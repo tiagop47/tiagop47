@@ -1,6 +1,6 @@
 # Hi, I'm Tiago Peixoto
 
-**Software Engineering Student @ ESTG – Politécnico do Porto (Portugal)**
+**Software Engineering Student @ ESTG – Universidade Técnica do Porto (Portugal)**
 
 Building production-ready **Full-Stack (.NET & Angular)** systems with a focus on clean architecture, concurrency, security, and reliable deployment.
 

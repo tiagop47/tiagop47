@@ -14,8 +14,7 @@ Building production-ready **Full-Stack (.NET & Angular)** systems with a focus o
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[GabineteFlow](https://github.com/tiagop47/GabineteFlow)** | Multi-clinic management platform with GDPR compliance, online booking, POS/cash register, critical SMS/Email workflows, certified invoicing & automated VPS deploy. | `.NET 10` · `Angular 22` · `PostgreSQL 18` · `Docker` · `Caddy` |
-| **[DockIn](https://github.com/tiagop47/DockIn)**| **[DockIn](https://github.com/tiagop47/DockIn)** | Sistema full-stack de gestão de armazéns e inventário em tempo
-    real (API, Web e Mobile). | `C#` · `.NET` · `Angular` · `Kotlin` |
+| **[DockIn](https://github.com/tiagop47/DockIn)** | Full-stack real-time warehouse and inventory management system (API, Web & Mobile). | `C#` · `.NET` · `Angular` · `Kotlin` |
 
 ---
 
